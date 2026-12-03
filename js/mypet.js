@@ -24,9 +24,9 @@ function paint() {
   const ch = st.ch[st.focus];
   const label = ch === 'Call' ? 'automated call' : (ch === 'Email' ? 'email' : 'text');
   $('[data-preview-lbl]').textContent = `Preview · ${label}`;
-  $('[data-preview-from]').textContent = ch === 'Email' ? 'reminders@kenilworthvets.ie' : (ch === 'Call' ? 'Incoming call · 01 496 0000' : 'KenilworthV · now');
+  $('[data-preview-from]').textContent = ch === 'Email' ? 'reminders@kenilworthvets.ie' : (ch === 'Call' ? 'Incoming call · 11111111' : 'KenilworthV · now');
   const msg = $('[data-preview-msg]');
-  msg.textContent = ch === 'Call' ? '“' + MYPET.msgs[st.focus].replace(' — Kenilworth Vets', '') + '” — read out by our automated line from 01 496 0000.' : MYPET.msgs[st.focus];
+  msg.textContent = ch === 'Call' ? '“' + MYPET.msgs[st.focus].replace(' — Kenilworth Vets', '') + '” — read out by our automated line from 11111111.' : MYPET.msgs[st.focus];
   msg.classList.toggle('is-email', ch === 'Email');
   const saved = $('[data-saved]'); saved.hidden = !st.saved; saved.textContent = `Saved — a test ${label} is on its way.`;
 }

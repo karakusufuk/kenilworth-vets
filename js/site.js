@@ -106,8 +106,8 @@ function setState(part) { Object.assign(st, part); render(); }
 /* ---------- emergency text by time ---------- */
 export function emergencyCopy(stat = status()) {
   return stat.open
-    ? { lead: `We're open until ${stat.close} today. Ring us and come straight down — we'll be at the door when you get here.`, who: 'Kenilworth Vets — open now', num: '01 496 0000', tel: '014960000', altLabel: 'Out of hours, the same number puts you through to', alt: 'Southside Out-of-Hours Vets, Terenure', altSub: 'Open all night, every night · 01 490 1100' }
-    : { lead: `We're closed right now, so ring our out-of-hours partner in Terenure. They're open all night and send us your notes in the morning.`, who: 'Southside Out-of-Hours Vets', num: '01 490 1100', tel: '014901100', altLabel: `We're back`, alt: 'Weekdays from 8:30, Saturdays from 9', altSub: 'Kenilworth Vets · 01 496 0000' };
+    ? { lead: `We're open until ${stat.close} today. Ring us and come straight down — we'll be at the door when you get here.`, who: 'Kenilworth Vets — open now', num: '11111111', tel: '11111111', altLabel: 'Out of hours, the same number puts you through to', alt: 'Southside Out-of-Hours Vets, Terenure', altSub: 'Open all night, every night · 11111111' }
+    : { lead: `We're closed right now, so ring our out-of-hours partner in Terenure. They're open all night and send us your notes in the morning.`, who: 'Southside Out-of-Hours Vets', num: '11111111', tel: '014901100', altLabel: `We're back`, alt: 'Weekdays from 8:30, Saturdays from 9', altSub: 'Kenilworth Vets · 11111111' };
 }
 function fillEmergency() {
   if (!strip) return;

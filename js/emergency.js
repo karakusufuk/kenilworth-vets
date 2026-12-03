@@ -7,8 +7,8 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 function paintHero() {
   const stat = status();
   const s = stat.open
-    ? { line: "We're open now — ring us", who: 'Kenilworth Vets', num: '01 496 0000', tel: '014960000', sub: 'After 7pm, the same number puts you through to Southside Out-of-Hours Vets in Terenure.' }
-    : { line: "We're closed — our out-of-hours partner is on", who: 'Southside Out-of-Hours Vets, Terenure', num: '01 490 1100', tel: '014901100', sub: 'Open all night, every night. They send us your notes first thing in the morning.' };
+    ? { line: "We're open now — ring us", who: 'Kenilworth Vets', num: '11111111', tel: '11111111', sub: 'After 7pm, the same number puts you through to Southside Out-of-Hours Vets in Terenure.' }
+    : { line: "We're closed — our out-of-hours partner is on", who: 'Southside Out-of-Hours Vets, Terenure', num: '11111111', tel: '014901100', sub: 'Open all night, every night. They send us your notes first thing in the morning.' };
   $$('[data-es]').forEach(el => { const k = el.getAttribute('data-es'); if (k === 'tel') el.setAttribute('href', 'tel:' + s.tel); else el.textContent = s[k]; });
 }
 paintHero();
